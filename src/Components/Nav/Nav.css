@@ -1,0 +1,97 @@
+.main-nav {
+
+  background: rgba(238, 241, 15, 0.9);
+
+  backdrop-filter: blur(10px);
+
+  padding: 15px;
+
+  position: sticky;
+
+  top: 0;
+
+  z-index: 1000;
+
+  width: 100%;
+
+  box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+}
+
+/* ========================= */
+/* LISTA */
+/* ========================= */
+
+.main-nav ul {
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  gap: 40px;
+
+  list-style: none;
+}
+
+/* ========================= */
+/* LINKS */
+/* ========================= */
+
+.main-nav a {
+
+  text-decoration: none;
+
+  color: #050505;
+
+  font-weight: bold;
+
+  font-size: 18px;
+
+  padding: 10px 18px;
+
+  border-radius: 10px;
+
+  transition: 0.3s;
+}
+
+/* ========================= */
+/* HOVER */
+/* ========================= */
+
+.main-nav a:hover {
+
+  color: white;
+
+  background-color: #050505;
+
+  transform: translateY(-2px);
+}
+
+/* ========================= */
+/* LINK ACTIVO */
+/* ========================= */
+
+.active-link {
+
+  background-color: #050505;
+
+  color: white !important;
+
+  box-shadow: 0 0 10px rgba(0,0,0,0.5);
+}
+
+/* ========================= */
+/* RESPONSIVE */
+/* ========================= */
+
+@media (max-width: 768px) {
+
+  .main-nav ul {
+
+    flex-direction: column;
+
+    gap: 15px;
+  }
+
+}

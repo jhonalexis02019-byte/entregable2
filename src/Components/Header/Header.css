@@ -1,0 +1,82 @@
+.header {
+
+  width: 100%;
+  height: 320px;
+
+  background-image: linear-gradient(
+      rgba(0, 0, 0, 0.6),
+      rgba(0, 0, 0, 0.7)
+    ),
+    url('../../Components/Img/bannerHeader.jpg');
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* ========================= */
+/* OVERLAY */
+/* ========================= */
+
+.overlay {
+    
+  width: 100%;
+  height: 100%;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  text-align: center;
+  padding: 20px;
+}
+
+/* ========================= */
+/* TITULO */
+/* ========================= */
+
+.header-title {
+
+  color: white;
+  font-size: 55px;
+  margin-bottom: 15px;
+
+  text-shadow: 0 0 10px black;
+}
+
+/* ========================= */
+/* SUBTITULO */
+/* ========================= */
+
+.header-subtitle {
+
+  color: #d1d5db;
+  font-size: 22px;
+
+  text-shadow: 0 0 10px black;
+}
+
+/* ========================= */
+/* RESPONSIVE */
+/* ========================= */
+
+@media (max-width: 768px) {
+
+  .header {
+    height: 240px;
+  }
+
+  .header-title {
+    font-size: 32px;
+  }
+
+  .header-subtitle {
+    font-size: 18px;
+  }
+
+}

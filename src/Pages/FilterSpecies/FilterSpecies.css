@@ -1,0 +1,87 @@
+.filter-page {
+  width: 100%;
+  min-height: 100vh;
+  padding: 20px;
+background: linear-gradient(to right, #296e0e, #aab91e);
+.title {
+  text-align: center;
+  color: white;
+  margin-bottom: 30px;
+}
+
+/* ========================= */
+/* FILTRO */
+/* ========================= */
+
+.filter-container {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 40px;
+}
+
+.filter-select {
+  padding: 10px 20px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+/* ========================= */
+/* PERSONAJES */
+/* ========================= */
+
+.characters-container {
+  width: 100%;
+
+  display: grid;
+
+  grid-template-columns: repeat(
+    auto-fit,
+    minmax(250px, 250px)
+  );
+
+  justify-content: center;
+
+  gap: 25px;
+}
+
+/* ========================= */
+/* LINKS */
+/* ========================= */
+
+.character-link {
+  text-decoration: none;
+}
+
+/* ========================= */
+/* MENSAJES */
+/* ========================= */
+
+.message {
+  color: white;
+  text-align: center;
+  font-size: 20px;
+}
+
+.error {
+  color: red;
+}
+
+/* ========================= */
+/* RESPONSIVE */
+/* ========================= */
+
+@media (max-width: 768px) {
+
+  .characters-container {
+
+    grid-template-columns: repeat(
+      auto-fit,
+      minmax(220px, 220px)
+    );
+
+  }
+}
+}
