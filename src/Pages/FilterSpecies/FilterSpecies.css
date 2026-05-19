@@ -9,9 +9,6 @@ background: linear-gradient(to right, #296e0e, #aab91e);
   margin-bottom: 30px;
 }
 
-/* ========================= */
-/* FILTRO */
-/* ========================= */
 
 .filter-container {
   display: flex;
@@ -28,9 +25,7 @@ background: linear-gradient(to right, #296e0e, #aab91e);
   cursor: pointer;
 }
 
-/* ========================= */
-/* PERSONAJES */
-/* ========================= */
+
 
 .characters-container {
   width: 100%;
@@ -47,17 +42,11 @@ background: linear-gradient(to right, #296e0e, #aab91e);
   gap: 25px;
 }
 
-/* ========================= */
-/* LINKS */
-/* ========================= */
 
 .character-link {
   text-decoration: none;
 }
 
-/* ========================= */
-/* MENSAJES */
-/* ========================= */
 
 .message {
   color: white;
@@ -69,9 +58,6 @@ background: linear-gradient(to right, #296e0e, #aab91e);
   color: red;
 }
 
-/* ========================= */
-/* RESPONSIVE */
-/* ========================= */
 
 @media (max-width: 768px) {
 

@@ -1,6 +1,3 @@
-/* ========================= */
-/* CONTENEDOR PRINCIPAL */
-/* ========================= */
 
 .containerPage {
   width: 100%;
@@ -10,9 +7,6 @@
   box-sizing: border-box;
 }
 
-/* ========================= */
-/* TITULO */
-/* ========================= */
 
 .title {
   text-align: center;
@@ -21,9 +15,6 @@
   font-size: 40px;
 }
 
-/* ========================= */
-/* CONTENEDOR PERSONAJES */
-/* ========================= */
 
 .characters-container {
 
@@ -41,10 +32,6 @@
   justify-items: center;
 }
 
-/* ========================= */
-/* LINKS */
-/* ========================= */
-
 .character-link {
   text-decoration: none;
   width: 100%;
@@ -52,9 +39,6 @@
   justify-content: center;
 }
 
-/* ========================= */
-/* MENSAJES */
-/* ========================= */
 
 .message {
   color: white;
@@ -67,9 +51,7 @@
   color: red;
 }
 
-/* ========================= */
-/* TABLETS */
-/* ========================= */
+
 
 @media (max-width: 1024px) {
 
@@ -89,9 +71,7 @@
 
 }
 
-/* ========================= */
-/* MOVILES */
-/* ========================= */
+
 
 @media (max-width: 768px) {
 

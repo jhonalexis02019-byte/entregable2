@@ -69,7 +69,7 @@ const FilterSpecies = () => {
 
       </div>
 
-      {/* LOADING */}
+     
       {
         loading && (
           <p className='message'>
@@ -78,7 +78,6 @@ const FilterSpecies = () => {
         )
       }
 
-      {/* ERROR */}
       {
         error && (
           <p className='message error'>
@@ -87,7 +86,7 @@ const FilterSpecies = () => {
         )
       }
 
-      {/* PERSONAJES */}
+    
       <div className="characters-container">
 
         {

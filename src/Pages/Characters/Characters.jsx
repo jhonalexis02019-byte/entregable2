@@ -37,7 +37,7 @@ const Characters = () => {
         Personajes
       </h1>
 
-      {/* LOADING */}
+    
       {
         loading && (
           <p className='message'>

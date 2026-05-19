@@ -1,5 +1,4 @@
 import { useEffect, useState } from 'react'
-// import './CharacterDetails.css'
 import { useNavigate, useParams } from 'react-router-dom'
 
 const CharacterDetails = () => {

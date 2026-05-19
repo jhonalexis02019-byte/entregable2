@@ -56,7 +56,7 @@ const CardCharacter = ({
 
       <CardActionArea>
 
-        {/* IMAGEN */}
+      
 
         <Box
           sx={{
@@ -88,11 +88,11 @@ const CardCharacter = ({
 
         </Box>
 
-        {/* CONTENIDO */}
+       
 
         <CardContent>
 
-          {/* NOMBRE */}
+        
 
           <Typography
 
